@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+
+:root {
+  /* Narrative Palette (Editorial Specifics) */
+  --primary-terracotta: #C06C5D;
+  --cream-bg: #F9F4F0;
+  --charcoal-text: #333333;
+  --dusty-blue: #8BA9C3;
+  --white: #FFFFFF;
+
+  /* Material Design 3 Spec Colors (From DESIGN.md YAML) */
+  --surface: #fbf9f8;
+  --surface-dim: #dcd9d9;
+  --surface-bright: #fbf9f8;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f6f3f2;
+  --surface-container: #f0eded;
+  --surface-container-high: #eae8e7;
+  --surface-container-highest: #e4e2e1;
+  --on-surface: #1b1c1c;
+  --on-surface-variant: #544340;
+  --inverse-surface: #303030;
+  --inverse-on-surface: #f3f0f0;
+  --outline: #87726f;
+  --outline-variant: #dac1bd;
+  --surface-tint: #93493b;
+  --primary: #904639;
+  --on-primary: #ffffff;
+  --primary-container: #ae5e50;
+  --on-primary-container: #fffbff;
+  --inverse-primary: #ffb4a6;
+  --secondary: #605e5b;
+  --on-secondary: #ffffff;
+  --secondary-container: #e6e2de;
+  --on-secondary-container: #666461;
+  --tertiary: #425f76;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #5a7890;
+  --on-tertiary-container: #fcfcff;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --primary-fixed: #ffdad4;
+  --primary-fixed-dim: #ffb4a6;
+  --on-primary-fixed: #3c0702;
+  --on-primary-fixed-variant: #763226;
+  --secondary-fixed: #e6e2de;
+  --secondary-fixed-dim: #cac6c2;
+  --on-secondary-fixed: #1d1b19;
+  --on-secondary-fixed-variant: #484644;
+  --tertiary-fixed: #cae6ff;
+  --tertiary-fixed-dim: #accae5;
+  --on-tertiary-fixed: #001e30;
+  --on-tertiary-fixed-variant: #2c4a60;
+  --background: #fbf9f8;
+  --on-background: #1b1c1c;
+  --surface-variant: #e4e2e1;
+
+  /* Typography Pairing Layer */
+  --font-narrative: 'Playfair Display', serif;
+  --font-functional: 'Inter', sans-serif;
+
+  /* Rounded Corner Radii */
+  --radius-sm: 0.25rem;
+  --radius-default: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Spacing Grid (8px Base Unit) */
+  --space-base: 8px;
+  --container-max: 1280px;
+  --gutter: 24px;
+  --margin-desktop: 64px;
+  --margin-mobile: 20px;
+  --section-gap: 120px;
+
+  /* Shadows (Tonal Layering Level 1) */
+  --card-shadow: 0 4px 30px rgba(51, 51, 51, 0.15); /* 15% opacity Charcoal, 30px blur, 4px Y-offset */
+}
+
+/* Base resets & layouts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-functional);
+  background-color: var(--cream-bg);
+  color: var(--charcoal-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Structural Container */
+.container {
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--margin-desktop);
+  padding-right: var(--margin-desktop);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: var(--margin-mobile);
+    padding-right: var(--margin-mobile);
+  }
+  :root {
+    --section-gap: 60px;
+  }
+}
+
+/* Typography Classes */
+.display-xl {
+  font-family: var(--font-narrative);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.headline-lg {
+  font-family: var(--font-narrative);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.headline-md {
+  font-family: var(--font-narrative);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.headline-sm {
+  font-family: var(--font-narrative);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.body-lg {
+  font-family: var(--font-functional);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.body-md {
+  font-family: var(--font-functional);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.label-md {
+  font-family: var(--font-functional);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.label-sm {
+  font-family: var(--font-functional);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Responsive Headline Overrides */
+@media (max-width: 768px) {
+  .display-xl {
+    font-size: 40px;
+  }
+  .headline-lg {
+    font-size: 32px; /* headline-lg-mobile */
+  }
+  .headline-md {
+    font-size: 26px;
+  }
+  .headline-sm {
+    font-size: 20px;
+  }
+}

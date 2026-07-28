@@ -1,0 +1,257 @@
+.about-page {
+  padding-top: 120px;
+  padding-bottom: var(--section-gap);
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.about-tag {
+  color: var(--primary-terracotta);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.about-subtitle {
+  max-width: 600px;
+  margin: 16px auto 0;
+  color: var(--on-surface-variant);
+}
+
+/* Brand Story */
+.about-story {
+  margin-bottom: var(--section-gap);
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.story-image-col {
+  width: 100%;
+}
+
+.story-image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: var(--radius-xl); /* Soft frame for editorial photography */
+  box-shadow: 0 8px 30px rgba(51, 51, 51, 0.06);
+}
+
+.story-content-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+.story-title {
+  color: var(--charcoal-text);
+}
+
+.story-lead {
+  color: var(--charcoal-text);
+  font-weight: 500;
+}
+
+/* Values Section */
+.about-values {
+  margin-bottom: var(--section-gap);
+}
+
+.values-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.values-header span {
+  color: var(--primary-terracotta);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gutter);
+}
+
+.value-card {
+  background-color: var(--white);
+  border: 1px solid rgba(51, 51, 51, 0.05);
+  box-shadow: 0 4px 24px rgba(51, 51, 51, 0.04);
+  border-radius: var(--radius-lg);
+  padding: 40px 32px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 108, 93, 0.2);
+  box-shadow: 0 10px 40px rgba(51, 51, 51, 0.08);
+}
+
+.value-number {
+  color: var(--primary-terracotta);
+  opacity: 0.12;
+  line-height: 1;
+  margin-bottom: -12px;
+}
+
+.value-title {
+  color: var(--charcoal-text);
+}
+
+/* Team Section */
+.about-team {
+  margin-bottom: 40px;
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.team-header span {
+  color: var(--primary-terracotta);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--gutter);
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.team-card-link {
+  display: block;
+  max-width: 540px;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.team-card-link:hover .team-card {
+  transform: translateY(-4px);
+  border-color: rgba(192, 108, 93, 0.2);
+  box-shadow: 0 10px 40px rgba(51, 51, 51, 0.08);
+}
+
+.team-card {
+  background-color: var(--white);
+  border: 1px solid rgba(51, 51, 51, 0.05);
+  box-shadow: 0 4px 24px rgba(51, 51, 51, 0.04);
+  border-radius: var(--radius-lg);
+  display: flex;
+  overflow: hidden;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  width: 100%;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 108, 93, 0.2);
+  box-shadow: 0 10px 40px rgba(51, 51, 51, 0.08);
+}
+
+.team-image-wrapper {
+  width: 180px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.team-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-info {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-name {
+  color: var(--charcoal-text);
+}
+
+.team-role {
+  color: var(--primary-terracotta);
+}
+
+.team-bio {
+  font-size: 14px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .story-grid {
+    gap: 40px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .team-card {
+    flex-direction: column;
+  }
+
+  .team-image-wrapper {
+    width: 100%;
+    height: 240px;
+  }
+
+  .team-info {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding-top: 100px;
+  }
+
+  .about-header {
+    margin-bottom: 48px;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .story-image {
+    height: 300px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .team-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+}

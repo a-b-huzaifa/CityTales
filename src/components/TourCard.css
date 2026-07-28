@@ -1,0 +1,128 @@
+.tour-card {
+  background-color: var(--white);
+  border-radius: var(--radius-lg); /* 1rem for editorial featured cards */
+  border: 1px solid rgba(51, 51, 51, 0.05); /* 1px Charcoal border at 5% opacity */
+  box-shadow: 0 4px 30px rgba(51, 51, 51, 0.08); /* Soft diffused shadow */
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tour-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 108, 93, 0.2); /* Slight terracotta border accent shift */
+  box-shadow: 0 8px 40px rgba(51, 51, 51, 0.15); /* Increased shadow spread */
+}
+
+.tour-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.tour-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tour-card:hover .tour-card-image {
+  transform: scale(1.06);
+}
+
+/* Dusty Blue category tag/chip */
+.tour-card-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: rgba(139, 169, 195, 0.12); /* 10% opacity background of Dusty Blue */
+  color: var(--dusty-blue); /* 100% opacity text */
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+.tour-card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.tour-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--on-surface-variant);
+  margin-bottom: 8px;
+}
+
+.tour-card-dot {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tour-card-title {
+  color: var(--charcoal-text);
+  margin-bottom: 16px;
+  line-height: 1.3;
+  /* Limit title to 2 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 62px;
+}
+
+.tour-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid rgba(51, 51, 51, 0.05);
+  padding-top: 16px;
+  margin-top: auto;
+}
+
+.tour-card-price-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.tour-card-price-label {
+  color: var(--on-surface-variant);
+  font-size: 10px;
+  margin-bottom: 2px;
+}
+
+.tour-card-price {
+  font-family: var(--font-narrative);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal-text);
+  line-height: 1;
+}
+
+.tour-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: var(--surface-container-low);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.tour-card-star {
+  color: var(--primary-terracotta);
+  font-size: 14px;
+}
+
+.tour-card-rating-val {
+  color: var(--charcoal-text);
+  font-weight: 600;
+}

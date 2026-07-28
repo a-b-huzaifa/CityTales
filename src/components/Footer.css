@@ -1,0 +1,125 @@
+.footer {
+  padding: 80px 0 40px 0;
+  background-color: var(--cream-bg);
+  border-top: 1px solid rgba(135, 114, 111, 0.15);
+  margin-top: auto; /* Ensures footer sticks to bottom if page content is short */
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footer-logo {
+  height: 200px;
+  width: auto;
+  object-fit: contain;
+  margin-top: -75px;
+  margin-bottom: -75px;
+  margin-left: -15px; /* Offset left transparent padding for alignment */
+}
+
+.footer-tagline {
+  color: var(--on-surface-variant);
+  max-width: 320px;
+}
+
+.footer-heading {
+  color: var(--charcoal-text);
+  margin-bottom: 24px;
+  opacity: 0.9;
+}
+
+.footer-links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link {
+  color: var(--on-surface-variant);
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+}
+
+.footer-link:hover {
+  color: var(--primary-terracotta);
+}
+
+.footer-contact-info {
+  color: var(--on-surface-variant);
+  margin-bottom: 12px;
+}
+
+.footer-social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-bottom {
+  margin-top: 64px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(135, 114, 111, 0.1);
+  text-align: center;
+}
+
+.footer-copyright {
+  color: var(--on-surface-variant);
+  opacity: 0.6;
+}
+
+/* Responsive Grid for Tablet and Mobile */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 0 30px 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-brand {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-brand .footer-tagline {
+    max-width: 100%;
+  }
+
+  .footer-links-col {
+    text-align: center;
+  }
+
+  .footer-link {
+    margin: 0 auto;
+  }
+
+  .footer-social-links {
+    align-items: center;
+  }
+
+  .footer-bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+  }
+}

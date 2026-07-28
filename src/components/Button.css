@@ -1,0 +1,52 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: var(--radius-default);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid transparent;
+  outline: none;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--primary-terracotta);
+  color: var(--white);
+  border-color: var(--primary-terracotta);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #a85244; /* Slightly deeper terracotta for rich hover state */
+  border-color: #a85244;
+  box-shadow: 0 4px 12px rgba(192, 108, 93, 0.2);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--charcoal-text);
+  border-color: var(--charcoal-text);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--charcoal-text);
+  color: var(--cream-bg);
+  transform: translateY(-1px);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
