@@ -1,6 +1,6 @@
 # CityTales — Cinematic Editorial Travel Walks
 
-> **DevWeekends Task 7**  
+> **DevWeekends Task 8**  
 > **React Project 0 — Tour & Travel App**  
 > *Objective: Build a responsive static tour and travel website in React. Focus areas include component decomposition, props drilling, and CSS inside React.*  
 >  
